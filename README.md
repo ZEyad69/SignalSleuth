@@ -5,9 +5,7 @@
 Time-series anomaly detection, evaluated honestly. 
 ![CI](https://github.com/ZEyad69/SignalSleuth/actions/workflows/python-app.yml/badge.svg)
 
-# SignalSleuth
-
-Time-series anomaly detection, evaluated honestly. SignalSleuth compares five detectors on all 250 series of the UCR Anomaly Archive with one threshold rule, several metrics (with and without Point Adjustment), paired statistical tests, and a way for a detector to say "not sure".
+SignalSleuth compares five detectors on all 250 series of the UCR Anomaly Archive with one threshold rule, several metrics (with and without Point Adjustment), paired statistical tests, and a way for a detector to say "not sure".
 
 ## Current Status
 
