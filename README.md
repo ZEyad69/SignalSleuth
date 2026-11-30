@@ -1,16 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_White.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_Black.png">
-    <img src="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_Black.png" width="420" alt="ZRAVEN — THINK. DESIGN. BUILD.">
-  </picture>
-</p>
+# SignalSleuth
 
-<p align="center"><strong>AN ENGINEERING PROJECT BY ZRAVEN</strong></p>
+**An independent engineering project by Zeyad Bakr**
 
----
-
-
+Time-series anomaly detection, evaluated honestly. 
 ![CI](https://github.com/ZEyad69/SignalSleuth/actions/workflows/python-app.yml/badge.svg)
 
 # SignalSleuth
@@ -199,8 +191,9 @@ The decisions behind every choice are in `reports/decisions.md`; the longer writ
 MIT, see `LICENSE`.
 
 ---
+---
 
 <p align="center">
-  <strong>Built by Zeyad Bakr</strong><br>
-  <a href="https://github.com/ZEyad69">ZRAVEN</a> · THINK. DESIGN. BUILD.
+  <strong>Developed by Zeyad Bakr</strong><br>
+  <a href="https://github.com/ZEyad69">GitHub Profile</a>
 </p>
